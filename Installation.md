@@ -1,5 +1,3 @@
-# Installation
-
 1. First of all, you need to install neuromation client:
 ```shell
 pip3 install --upgrade neuromation==0.1.6 \
