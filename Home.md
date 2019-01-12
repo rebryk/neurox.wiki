@@ -14,10 +14,10 @@ NeuroX is a simple job manager for the Neuromation Platform for MacOS, which all
 
 ## Tutorials
 ### Neuromation CLI
-- Installation
-- Create a Docker image 
-- Running a simple job
-- Storage usage
+- [Installation](https://github.com/rebryk/neurox/wiki/Installation)
+- [Create a Docker image](https://github.com/rebryk/neurox/wiki/Create-a-Docker-image)
+- [Running a simple job](https://github.com/rebryk/neurox/wiki/Running-a-simple-job)
+- [Storage usage](https://github.com/rebryk/neurox/wiki/Storage-usage)
 - Attach to job using SSH
 - Enable remote debugging
 - Run a job with Jupyter
