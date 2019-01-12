@@ -17,7 +17,7 @@ NeuroX is a simple job manager for the Neuromation Platform for MacOS, which all
 - Installation
 - Create a Docker image 
 - Running a simple job
-- Using storage
+- Storage usage
 - Attach to job using SSH
 - Enable remote debugging
 - Run a job with Jupyter
