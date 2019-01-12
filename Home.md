@@ -1,7 +1,7 @@
 ## What is the Neuromation Platform?  
 The [Neuromation Platform](http://platform.neuromation.io) is a platform that allows you to perform computations which you don't want or even are not able to perform on your computer. 
 
-Just imagine, you have to train a Machine Learning model on a hude dataset (~50GB). But it takes a lot of time to train it with your weak processor and integrated GPU. The platform allows you to run a powerful Docker container (it's called `job`) to get this work done. You can specify the amount of RAM and the number of CPUs, GPUs to fulfill your request.
+Just imagine, you have to train a Machine Learning model on a huge dataset (~50GB). But it takes a lot of time to train it with your weak processor and integrated GPU. The platform allows you to run a powerful Docker container (it's called `job`) to get this work done. You can specify the amount of RAM and the number of CPUs, GPUs to fulfill your request.
 
 ## What is the NeuroX?
 NeuroX is a simple job manager for the Neuromation Platform for MacOS, which allows you to:
@@ -24,7 +24,7 @@ NeuroX is a simple job manager for the Neuromation Platform for MacOS, which all
 
 ### NeuroX
 - Installation
-- Running a simple job
+- Running a job
 - Attach to job using SSH
 - Enable remote debugging
 - Using presets
