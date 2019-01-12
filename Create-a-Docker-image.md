@@ -35,4 +35,4 @@ neuro image push platform-api-hello-world:latest
 ```
 
 Awesome! You have uploaded your first image into the Neuromation Platform!<br>
-Take a look on `the next part` of this tutorial to get understanding how to run jobs.
+Take a look on [the next part](https://github.com/rebryk/neurox/wiki/Running-a-simple-job) of this tutorial to get understanding how to run jobs.
