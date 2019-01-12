@@ -23,7 +23,7 @@ docker build -t platform-api-hello-world .
 
 ### 3. Upload your image
 Once you've built the image, you should push it into Neuromation registry to be able to create jobs from it.
-In order for you to be able to upload new images you have to login into platform:
+In order for you to be able to upload new images you have to login into the platform:
 ```shell  
 neuro config auth <TOKEN>  
 curl -s -H "Authorization: Bearer <TOKEN>" https://platform.staging.neuromation.io/api/v1/storage/\?liststatus  
