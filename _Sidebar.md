@@ -9,7 +9,7 @@
 
 ## NeuroX
 - Installation
-- Running a simple job
+- Running a job
 - Attach to job using SSH
 - Enable remote debugging
 - Using presets
