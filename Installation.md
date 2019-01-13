@@ -46,3 +46,8 @@ $ neuro config url https://platform.staging.neuromation.io/api/v1
 ```shell
 $ neuro config auth <TOKEN>
 ```
+
+### 4. Specify path to RSA private key
+```
+$ neuro config id_rsa ~/.ssh/id_rsa
+```
