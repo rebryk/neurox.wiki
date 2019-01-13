@@ -1,4 +1,4 @@
-### 1. The first launch
+### 1. Open NeuroX application
 Open `NeuroX.app` and specify all settings.
 
 ### 2. Create a job
