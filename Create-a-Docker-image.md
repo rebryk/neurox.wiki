@@ -18,20 +18,20 @@ If you are not familiar with Dockerfiles, refer to the [documentation](https://d
 ### 2. Build a Docker image
 Using `docker build` you can build an image from a `Dockerfile`:
 ```
-docker build -t platform-api-hello-world .
+$ docker build -t platform-api-hello-world .
 ```
 
 ### 3. Upload your image
 Once you've built the image, you should push it into Neuromation registry to be able to create jobs from it.
 In order for you to be able to upload new images you have to login into the platform:
 ```shell  
-neuro config auth <TOKEN>  
-curl -s -H "Authorization: Bearer <TOKEN>" https://platform.staging.neuromation.io/api/v1/storage/\?liststatus  
+$ neuro config auth <TOKEN>  
+$ curl -s -H "Authorization: Bearer <TOKEN>" https://platform.staging.neuromation.io/api/v1/storage/\?liststatus  
 ```
 
 Use `neuro image push` command to upload the image:
 ```shell
-neuro image push platform-api-hello-world:latest
+$ neuro image push platform-api-hello-world:latest
 ```
 
 Awesome! You have uploaded your first image into the Neuromation Platform!<br>
