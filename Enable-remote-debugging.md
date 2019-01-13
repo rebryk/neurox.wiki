@@ -11,7 +11,7 @@ In this example, the remote port will be on `localhost:1489`.
 [Download](https://www.jetbrains.com/pycharm/download/) and install PyCharm Professional to be able to debug on the platform using a remote interpreter.
 
 ### 4. Setup deployment
-Create your PyCharm project and open **"Tools > Deployment > Configuration..."**
+Create your PyCharm project and open **"Tools > Deployment > Configuration..."**:
 ![Image 1](https://habrastorage.org/webt/od/de/av/oddeavwxyb7jj5jhnmhlwrb-d8c.png)
 
 Add new `SFTP` server:
@@ -28,10 +28,10 @@ $ ssh-add
 Identity added: /Users/rebryk/.ssh/id_rsa
 ```
 
-Click **"Test Connection"** to verify that everything works.
+Click **"Test Connection"** to verify that everything works:
 ![Image 4](https://habrastorage.org/webt/-s/ql/lq/-sqllqzkrsqhef8vdnxv1uv9g_m.png)
 
-Open **"Mappings"** tab. As soon as you save or create a file in your local path, it will be copied to the **“Deployment path”** on your remote server. 
+Open **"Mappings"** tab. As soon as you save or create a file in your local path, it will be copied to the **“Deployment path”** on your remote server.:
 ![Image 5](https://habrastorage.org/webt/kw/0f/ak/kw0fak21tjazf_qf0dcj41cbo4c.png)
 
 Now we are finished with the preferences, click on **“OK”**, and then click **“Tools > Deployment > Automatic Upload”** and confirm that it is checked:
@@ -39,7 +39,7 @@ Now we are finished with the preferences, click on **“OK”**, and then click 
 
 ### 5. Setup Python interpreter
 Open **"PyCharm > Preferences... > Project Interpreter"** and add a new SSH interpreter. 
-Select `Move this server to IDE settings` option.
+Select `Move this server to IDE settings` option:
 ![Image 7](https://habrastorage.org/webt/na/wy/md/nawymdgofnpvd3on7pjjchsx99u.png)
 ![Image 8](https://habrastorage.org/webt/mc/og/xn/mcogxnnxxr2tptwikpltftd36f0.png)
 
