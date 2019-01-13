@@ -8,8 +8,6 @@
 - [Run a job with Jupyter](https://github.com/rebryk/neurox/wiki/Run-a-job-with-Jupyter)
 
 ## NeuroX
-- Installation
-- Running a job
-- Attach to job using SSH
-- Enable remote debugging
-- Using presets
+- [Installation](https://github.com/rebryk/neurox/wiki/NeuroX-installation)
+- [Running a job](https://github.com/rebryk/neurox/wiki/Running-a-job)
+- [Using presets](https://github.com/rebryk/neurox/wiki/Using-presets)
