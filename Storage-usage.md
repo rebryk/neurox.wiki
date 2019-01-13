@@ -12,12 +12,12 @@ You can use `neuro store` command to:
 
 Let's copy `dataset.zip` from our computer to the storage:
 ```
-neuro store cp dataset.zip storage://<USERNAME>/
+$ neuro store cp dataset.zip storage://<USERNAME>/
 ```
 
 Use `neuro store ls` to list storage contents:
 ```
-neuro store ls storage://<USERNAME>/
+$ neuro store ls storage://<USERNAME>/
 ```
 
 Example output:
@@ -34,5 +34,5 @@ Add `--volume` flag when you submit a job to mount the storage.
 
 The following options will mount your personal storage to the `data` directory inside the container:
 ```
-neuro job submit --volume storage://<USERNAME>:/data:rw registry.staging.neuromation.io/<USERNAME>/platform-api-hello-world:latest
+$ neuro job submit --volume storage://<USERNAME>:/data:rw registry.staging.neuromation.io/<USERNAME>/platform-api-hello-world:latest
 ```
